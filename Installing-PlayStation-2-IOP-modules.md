@@ -4,14 +4,14 @@ Make sure that you have a working R5900 cross-compiler, or begin by [[installing
 
 Clone the PlayStation 2 [[IOP module|https://github.com/frno7/iopmod]] repository with
 
-```
-git clone https://github.com/frno7/iopmod.git
+```shell
+$ git clone https://github.com/frno7/iopmod.git
 ```
 
 then do ``cd iopmod`` followed by
 
-```
-make CROSS_COMPILE=mipsr5900el-unknown-linux-gnu-
+```shell
+$ make CROSS_COMPILE=mipsr5900el-unknown-linux-gnu-
 ```
 
 to obtain the IOP modules as IRX files in the `module` directory. These IRX files are to be installed as firmware in the ``lib/firmware/ps2`` directory when [building a PlayStation 2 Linux INITRAMFS root filesystem](https://github.com/frno7/linux/wiki/Building-a-PlayStation-2-initramfs).
